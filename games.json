@@ -1,20 +1,83 @@
 [
   {
-    "id": "game-1",
-    "title": "Retro Arcade Game",
+    "id": "bitlife",
+    "title": "BitLife - Life Simulator",
     "category": "Arcade",
-    "thumbnail": "https://picsum.photos",
-    "iframeUrl": "https://example.com"
+    "thumbnail": "https://github.io",
+    "iframeUrl": "https://github.io"
   },
   {
-    "id": "game-2",
-    "title": "Space Shooter",
+    "id": "retro-bowl",
+    "title": "Retro Bowl",
+    "category": "Sports",
+    "thumbnail": "https://crazygames.com",
+    "iframeUrl": "https://github.io"
+  },
+  {
+    "id": "subway-surfers",
+    "title": "Subway Surfers",
     "category": "Action",
-    "thumbnail": "https://picsum.photos",
-    "iframeUrl": "https://example.com"
+    "thumbnail": "https://crazygames.com",
+    "iframeUrl": "https://subway-surfers.github.io/subway-surfers/"
   },
   {
-    "id": "game-3",
+    "id": "1v1-lol",
+    "title": "1v1.LOL",
+    "category": "Action",
+    "thumbnail": "https://crazygames.com",
+    "iframeUrl": "https://1v1.lol"
+  },
+  {
+    "id": "slope",
+    "title": "Slope 3D",
+    "category": "Arcade",
+    "thumbnail": "https://crazygames.com",
+    "iframeUrl": "https://github.io"
+  },
+  {
+    "id": "tunnel-rush",
+    "title": "Tunnel Rush",
+    "category": "Arcade",
+    "thumbnail": "https://crazygames.com",
+    "iframeUrl": "https://tunnel-rush.github.io/"
+  },
+  {
+    "id": "moto-x3m",
+    "title": "Moto X3M Bike Race",
+    "category": "Sports",
+    "thumbnail": "https://crazygames.com",
+    "iframeUrl": "https://moto-x3m.github.io/"
+  },
+  {
+    "id": "basket-random",
+    "title": "Basket Random",
+    "category": "Sports",
+    "thumbnail": "https://crazygames.com",
+    "iframeUrl": "https://basket-random.github.io/"
+  },
+  {
+    "id": "drive-mad",
+    "title": "Drive Mad",
+    "category": "Sports",
+    "thumbnail": "https://crazygames.com",
+    "iframeUrl": "https://drive-mad.github.io/"
+  },
+  {
+    "id": "geometry-dash",
+    "title": "Geometry Dash Lite",
+    "category": "Arcade",
+    "thumbnail": "https://crazygames.com",
+    "iframeUrl": "https://geometry-dash.github.io/"
+  },
+  {
+    "id": "2048",
+    "title": "2048",
+    "category": "Puzzle",
+    "thumbnail": "https://crazygames.com",
+    "iframeUrl": "https://github.io"
+  },
+  {
+    "id": "sudoku",
     "title": "Sudoku Master",
     "category": "Puzzle",
     "thumbnail": "https://picsum.photos",
