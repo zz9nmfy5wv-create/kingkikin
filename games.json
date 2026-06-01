@@ -1,0 +1,23 @@
+[
+  {
+    "id": "game-1",
+    "title": "Retro Arcade Game",
+    "category": "Arcade",
+    "thumbnail": "https://picsum.photos",
+    "iframeUrl": "https://example.com"
+  },
+  {
+    "id": "game-2",
+    "title": "Space Shooter",
+    "category": "Action",
+    "thumbnail": "https://picsum.photos",
+    "iframeUrl": "https://example.com"
+  },
+  {
+    "id": "game-3",
+    "title": "Sudoku Master",
+    "category": "Puzzle",
+    "thumbnail": "https://picsum.photos",
+    "iframeUrl": "https://example.com"
+  }
+]
