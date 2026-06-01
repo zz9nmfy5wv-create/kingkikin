@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unblocked Games Vault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo" id="logo">🎮 ArcadeVault</div>
+    </header>
+
+    <main id="catalog-view" class="active-view">
+        <section class="filter-bar">
+            <input type="text" id="search-input" placeholder="Search games...">
+            <div class="category-buttons" id="category-buttons">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="Arcade">Arcade</button>
+                <button class="filter-btn" data-category="Action">Action</button>
+                <button class="filter-btn" data-category="Puzzle">Puzzle</button>
+            </div>
+        </section>
+
+        <div class="game-grid" id="game-grid"></div>
+    </main>
+
+    <section id="player-view" class="hidden-view">
+        <div class="controls">
+            <button id="back-btn" class="control-btn">⬅ Back to Games</button>
+            <h2 id="current-game-title">Game Title</h2>
+        </div>
+        <div class="iframe-container" id="iframe-container"></div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
